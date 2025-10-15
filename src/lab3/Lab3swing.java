@@ -118,7 +118,7 @@ public class Lab3swing extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void PopActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_PopActionPerformed
-       if (Stack.pop()=="null"){
+       if (Stack.pop().equalsIgnoreCase("null")){
            JOptionPane.showMessageDialog(this, "No Input to Undo", "Empty Stack", JOptionPane.ERROR_MESSAGE);
            return;
        }

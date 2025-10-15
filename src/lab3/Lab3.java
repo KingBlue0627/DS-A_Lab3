@@ -1,5 +1,4 @@
 package lab3;
-import java.util.Stack;
 public class Lab3 {
     private String[] arr;
     private int capacity;
